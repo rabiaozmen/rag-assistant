@@ -1,0 +1,28 @@
+[project]
+name = "rag-proje"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rabia Özmen", email = "170664946+rabiaozmen@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-ollama>=1.2.0",
+    "langchain-openai>=1.8.6",
+    "langchain-pinecone>=0.2.13",
+    "langchain-text-splitters>=1.2.0",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+    "tavily-python>=0.8.5",
+]
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
